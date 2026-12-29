@@ -24,7 +24,7 @@ The WhatsApp number is hardcoded in `routes/api.js:18`. Format: `521` + 10 digit
 - SQLite at `db/lupi.db` (sql.js)
 - Tables: `products`, `categories`, `blog_posts`
 - Empty on first run - add from backoffice
-- Password for backoffice: `lupi2025`
+- Change the backoffice password at `/backoffice/password` before publishing
 
 ## Backoffice
 - URL: `/backoffice`
